@@ -1,9 +1,8 @@
 ---
----
-permalink: /
+layout: single
+permalink: /about/
 title: "About"
 author_profile: true
----
 ---
 I am **Ali M. Youssef Ahmed El-Helaly**, a Teaching Assistant and academic researcher in Mathematics.
 
