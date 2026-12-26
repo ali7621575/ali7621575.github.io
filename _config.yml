@@ -14,10 +14,10 @@ include:
 author:
   avatar: "profile.png"
   name: "Ali M. Youssef Ahmed El-Helaly"
-  bio: "Teaching Assistant and Ph.D. student in Mathematics. My research interests include harmonic analysis, alpha-harmonic and hyperbolic harmonic functions, fractional calculus, special functions, complex analysis, and PDE-related analysis."
+  bio: "Teaching Assistant and Ph.D. candidate in Mathematics. My research interests include harmonic analysis, alpha-harmonic and hyperbolic harmonic functions, fractional calculus, special functions, complex analysis, and PDE-related analysis."
   location: "Dhahran, Saudi Arabia"
   employer: "Sohag University / King Fahd University of Petroleum and Minerals"
-  email: "p202315690@kfupm.edu.sa"
+  email: "g202315690@kfupm.edu.sa"
   github: "ali7621575"
   googlescholar: "https://scholar.google.com.eg/citations?user=HcgO3GMAAAJ&hl=en"
   researchgate: "https://www.researchgate.net/profile/Ali-Ahmed-207"
@@ -86,3 +86,33 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll-redirect-from
+
+# Keep starter examples in Git history without publishing them.
+exclude:
+  - _publications/2009-10-01-paper-title-number-1.md
+  - _publications/2010-10-01-paper-title-number-2.md
+  - _publications/2015-10-01-paper-title-number-3.md
+  - _publications/2024-02-17-paper-title-number-4.md
+  - _publications/2025-06-08-paper-title-number-5.md
+  - _talks/2012-03-01-talk-1.md
+  - _talks/2013-03-01-tutorial-1.md
+  - _talks/2014-02-01-talk-2.md
+  - _talks/2014-03-01-talk-3.md
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - _posts
+  - _portfolio
+  - _pages/archive-layout-with-content.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/cv-json.md
+  - _pages/talkmap.html
+  - talkmap
+  - markdown_generator
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
