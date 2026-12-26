@@ -1,18 +1,25 @@
 main:
+  - title: "Home"
+    url: "/"
+  - title: "Education"
+    url: "/#education"
   - title: "Research"
-    url: /research/
-
+    url: "/#research"
   - title: "Publications"
-    url: /publications/
-
+    url: "/#publications"
+  - title: "Scopus"
+    url: "/#scopus"
+  - title: "Projects"
+    url: "/#projects"
+  - title: "Conferences"
+    url: "/#conferences"
+  - title: "Academic Service"
+    url: "/#service"
   - title: "Teaching"
-    url: /teaching/
-
-  - title: "Talks"
-    url: /talks/
-
+    url: "/#teaching"
+  - title: "YouTube"
+    url: "/youtube/"
   - title: "CV"
-    url: /cv/
-
+    url: "/files/Ali_Ahmed_CV.pdf"
   - title: "Contact"
-    url: /contact/
+    url: "/#contact"
